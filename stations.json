@@ -1,0 +1,482 @@
+[
+  {
+    "name": "Record",
+    "genre": "Mainstream",
+    "url": "https://radiorecord.hostingradio.ru/rr_main96.aacp"
+  },
+  {
+    "name": "Tiesto",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/tiesto96.aacp"
+  },
+  {
+    "name": "David Guetta",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/guetta96.aacp"
+  },
+  {
+    "name": "Armin van Buuren",
+    "genre": "Trance",
+    "url": "https://radiorecord.hostingradio.ru/armin96.aacp"
+  },
+  {
+    "name": "Russian Mix",
+    "genre": "Русская музыка",
+    "url": "https://radiorecord.hostingradio.ru/rus96.aacp"
+  },
+  {
+    "name": "Супердискотека 90-х",
+    "genre": "Ретро",
+    "url": "https://radiorecord.hostingradio.ru/sd9096.aacp"
+  },
+  {
+    "name": "Russian Hits",
+    "genre": "Русская музыка",
+    "url": "https://radiorecord.hostingradio.ru/russianhits64.aacp"
+  },
+  {
+    "name": "Chill-Out",
+    "genre": "Chill",
+    "url": "https://radiorecord.hostingradio.ru/chil96.aacp"
+  },
+  {
+    "name": "Deep",
+    "genre": "House",
+    "url": "https://radiorecord.hostingradio.ru/deep96.aacp"
+  },
+  {
+    "name": "Megamix",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/mix96.aacp"
+  },
+  {
+    "name": "Remix",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/rmx96.aacp"
+  },
+  {
+    "name": "Рекорд 00-х",
+    "genre": "Ретро",
+    "url": "https://radiorecord.hostingradio.ru/200096.aacp"
+  },
+  {
+    "name": "Big Hits",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/bighits96.aacp"
+  },
+  {
+    "name": "Маятник Фуко",
+    "genre": "Rap / Urban",
+    "url": "https://radiorecord.hostingradio.ru/mf96.aacp"
+  },
+  {
+    "name": "Chill House",
+    "genre": "Chill / House",
+    "url": "https://radiorecord.hostingradio.ru/chillhouse96.aacp"
+  },
+  {
+    "name": "Trancemission",
+    "genre": "Trance",
+    "url": "https://radiorecord.hostingradio.ru/tm96.aacp"
+  },
+  {
+    "name": "Record 80-х",
+    "genre": "Ретро",
+    "url": "https://radiorecord.hostingradio.ru/198096.aacp"
+  },
+  {
+    "name": "Rock",
+    "genre": "Rock",
+    "url": "https://radiorecord.hostingradio.ru/rock96.aacp"
+  },
+  {
+    "name": "Russian Gold",
+    "genre": "Русская музыка",
+    "url": "https://radiorecord.hostingradio.ru/russiangold96.aacp"
+  },
+  {
+    "name": "Pirate Station",
+    "genre": "Drum & Bass",
+    "url": "https://radiorecord.hostingradio.ru/ps96.aacp"
+  },
+  {
+    "name": "Innocence",
+    "genre": "Chill",
+    "url": "https://radiorecord.hostingradio.ru/ibiza96.aacp"
+  },
+  {
+    "name": "Party 24/7",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/party96.aacp"
+  },
+  {
+    "name": "Record Gold",
+    "genre": "Ретро",
+    "url": "https://radiorecord.hostingradio.ru/gold96.aacp"
+  },
+  {
+    "name": "Summer Dance",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/summerparty96.aacp"
+  },
+  {
+    "name": "На Хайпе",
+    "genre": "Rap / Urban",
+    "url": "https://radiorecord.hostingradio.ru/hype96.aacp"
+  },
+  {
+    "name": "Phonk",
+    "genre": "Rap / Urban",
+    "url": "https://radiorecord.hostingradio.ru/phonk96.aacp"
+  },
+  {
+    "name": "Руки Вверх!",
+    "genre": "Русская музыка",
+    "url": "https://radiorecord.hostingradio.ru/rv96.aacp"
+  },
+  {
+    "name": "Rap Hits",
+    "genre": "Rap / Urban",
+    "url": "https://radiorecord.hostingradio.ru/rap96.aacp"
+  },
+  {
+    "name": "Rap Classics",
+    "genre": "Rap / Urban",
+    "url": "https://radiorecord.hostingradio.ru/rapclassics96.aacp"
+  },
+  {
+    "name": "Trance Classics",
+    "genre": "Trance",
+    "url": "https://radiorecord.hostingradio.ru/trancehits96.aacp"
+  },
+  {
+    "name": "VIP House",
+    "genre": "House",
+    "url": "https://radiorecord.hostingradio.ru/vip96.aacp"
+  },
+  {
+    "name": "Bass House",
+    "genre": "House",
+    "url": "https://radiorecord.hostingradio.ru/jackin96.aacp"
+  },
+  {
+    "name": "Organic",
+    "genre": "House",
+    "url": "https://radiorecord.hostingradio.ru/organic96.aacp"
+  },
+  {
+    "name": "Black Rap",
+    "genre": "Rap / Urban",
+    "url": "https://radiorecord.hostingradio.ru/yo96.aacp"
+  },
+  {
+    "name": "Summer Lounge",
+    "genre": "Chill",
+    "url": "https://radiorecord.hostingradio.ru/summerlounge64.aacp"
+  },
+  {
+    "name": "D'n'B Classics",
+    "genre": "Drum & Bass",
+    "url": "https://radiorecord.hostingradio.ru/drumhits96.aacp"
+  },
+  {
+    "name": "10's Dance",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/201096.aacp"
+  },
+  {
+    "name": "EDM",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/club96.aacp"
+  },
+  {
+    "name": "Lo-Fi",
+    "genre": "Chill",
+    "url": "https://radiorecord.hostingradio.ru/lofi96.aacp"
+  },
+  {
+    "name": "Workout",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/workout96.aacp"
+  },
+  {
+    "name": "Neurofunk",
+    "genre": "Drum & Bass",
+    "url": "https://radiorecord.hostingradio.ru/neurofunk96.aacp"
+  },
+  {
+    "name": "Breaks",
+    "genre": "Breaks",
+    "url": "https://radiorecord.hostingradio.ru/brks96.aacp"
+  },
+  {
+    "name": "Tropical",
+    "genre": "House",
+    "url": "https://radiorecord.hostingradio.ru/trop96.aacp"
+  },
+  {
+    "name": "Tech House",
+    "genre": "House",
+    "url": "https://radiorecord.hostingradio.ru/techouse96.aacp"
+  },
+  {
+    "name": "Trap",
+    "genre": "Rap / Urban",
+    "url": "https://radiorecord.hostingradio.ru/trap96.aacp"
+  },
+  {
+    "name": "Liquid Funk",
+    "genre": "Drum & Bass",
+    "url": "https://radiorecord.hostingradio.ru/liquidfunk96.aacp"
+  },
+  {
+    "name": "Dubstep",
+    "genre": "Bass",
+    "url": "https://radiorecord.hostingradio.ru/dub96.aacp"
+  },
+  {
+    "name": "House Hits",
+    "genre": "House",
+    "url": "https://radiorecord.hostingradio.ru/househits96.aacp"
+  },
+  {
+    "name": "GOA/PSY",
+    "genre": "Trance",
+    "url": "https://radiorecord.hostingradio.ru/goa96.aacp"
+  },
+  {
+    "name": "Trancehouse",
+    "genre": "Trance",
+    "url": "https://radiorecord.hostingradio.ru/trancehouse96.aacp"
+  },
+  {
+    "name": "Ambient",
+    "genre": "Chill",
+    "url": "https://radiorecord.hostingradio.ru/ambient96.aacp"
+  },
+  {
+    "name": "TOP 100 EDM",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/top100edm96.aacp"
+  },
+  {
+    "name": "Dream Dance",
+    "genre": "Trance",
+    "url": "https://radiorecord.hostingradio.ru/dream96.aacp"
+  },
+  {
+    "name": "Techno",
+    "genre": "Techno",
+    "url": "https://radiorecord.hostingradio.ru/techno96.aacp"
+  },
+  {
+    "name": "Live DJ-sets",
+    "genre": "DJ Sets",
+    "url": "https://radiorecord.hostingradio.ru/livedjsets96.aacp"
+  },
+  {
+    "name": "70's Dance",
+    "genre": "Ретро",
+    "url": "https://radiorecord.hostingradio.ru/197096.aacp"
+  },
+  {
+    "name": "Technopop",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/technopop96.aacp"
+  },
+  {
+    "name": "Minimal/Tech",
+    "genre": "Techno",
+    "url": "https://radiorecord.hostingradio.ru/mini96.aacp"
+  },
+  {
+    "name": "Dream Pop",
+    "genre": "Pop",
+    "url": "https://radiorecord.hostingradio.ru/dreampop96.aacp"
+  },
+  {
+    "name": "House Classics",
+    "genre": "House",
+    "url": "https://radiorecord.hostingradio.ru/houseclss96.aacp"
+  },
+  {
+    "name": "Uplifting",
+    "genre": "Trance",
+    "url": "https://radiorecord.hostingradio.ru/uplift96.aacp"
+  },
+  {
+    "name": "Eurodance",
+    "genre": "Ретро",
+    "url": "https://radiorecord.hostingradio.ru/eurodance96.aacp"
+  },
+  {
+    "name": "60's Dance",
+    "genre": "Ретро",
+    "url": "https://radiorecord.hostingradio.ru/cadillac96.aacp"
+  },
+  {
+    "name": "Future Rave",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/futurerave96.aacp"
+  },
+  {
+    "name": "Future House",
+    "genre": "House",
+    "url": "https://radiorecord.hostingradio.ru/fut96.aacp"
+  },
+  {
+    "name": "UK Garage",
+    "genre": "Bass",
+    "url": "https://radiorecord.hostingradio.ru/ukgarage96.aacp"
+  },
+  {
+    "name": "Reggae",
+    "genre": "Reggae",
+    "url": "https://radiorecord.hostingradio.ru/reggae96.aacp"
+  },
+  {
+    "name": "Disco/Funk",
+    "genre": "Ретро",
+    "url": "https://radiorecord.hostingradio.ru/discofunk96.aacp"
+  },
+  {
+    "name": "Dancecore",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/dc96.aacp"
+  },
+  {
+    "name": "Hard Bass",
+    "genre": "Bass",
+    "url": "https://radiorecord.hostingradio.ru/hbass96.aacp"
+  },
+  {
+    "name": "Electro",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/elect96.aacp"
+  },
+  {
+    "name": "Progressive",
+    "genre": "House",
+    "url": "https://radiorecord.hostingradio.ru/progr96.aacp"
+  },
+  {
+    "name": "EDM Classics",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/edmhits96.aacp"
+  },
+  {
+    "name": "Hardstyle",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/teo96.aacp"
+  },
+  {
+    "name": "Darkside",
+    "genre": "Drum & Bass",
+    "url": "https://radiorecord.hostingradio.ru/darkside96.aacp"
+  },
+  {
+    "name": "Synthwave",
+    "genre": "Electronic",
+    "url": "https://radiorecord.hostingradio.ru/synth96.aacp"
+  },
+  {
+    "name": "Latina Dance",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/latina96.aacp"
+  },
+  {
+    "name": "Tecktonik",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/tecktonik96.aacp"
+  },
+  {
+    "name": "Future Bass",
+    "genre": "Bass",
+    "url": "https://radiorecord.hostingradio.ru/fbass96.aacp"
+  },
+  {
+    "name": "Гоп FM",
+    "genre": "Русская музыка",
+    "url": "https://radiorecord.hostingradio.ru/gop96.aacp"
+  },
+  {
+    "name": "Midtempo",
+    "genre": "Electronic",
+    "url": "https://radiorecord.hostingradio.ru/mt96.aacp"
+  },
+  {
+    "name": "Jungle",
+    "genre": "Drum & Bass",
+    "url": "https://radiorecord.hostingradio.ru/jungle96.aacp"
+  },
+  {
+    "name": "Hypnotic",
+    "genre": "Techno",
+    "url": "https://radiorecord.hostingradio.ru/hypno96.aacp"
+  },
+  {
+    "name": "Rave FM",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/rave96.aacp"
+  },
+  {
+    "name": "Moombahton",
+    "genre": "Dance / EDM",
+    "url": "https://radiorecord.hostingradio.ru/mmbt96.aacp"
+  },
+  {
+    "name": "2-step",
+    "genre": "Bass",
+    "url": "https://radiorecord.hostingradio.ru/2step96.aacp"
+  },
+  {
+    "name": "Медляк FM",
+    "genre": "Pop",
+    "url": "https://radiorecord.hostingradio.ru/mdl96.aacp"
+  },
+  {
+    "name": "Веснушка FM",
+    "genre": "Детское",
+    "url": "https://radiorecord.hostingradio.ru/deti96.aacp"
+  },
+  {
+    "name": "Groove/Tribal",
+    "genre": "House",
+    "url": "https://radiorecord.hostingradio.ru/groovetribal96.aacp"
+  },
+  {
+    "name": "Гастарбайтер FM",
+    "genre": "Русская музыка",
+    "url": "https://radiorecord.hostingradio.ru/gast96.aacp"
+  },
+  {
+    "name": "Нафталин FM",
+    "genre": "Ретро",
+    "url": "https://radiorecord.hostingradio.ru/naft96.aacp"
+  },
+  {
+    "name": "Симфония FM",
+    "genre": "Classical",
+    "url": "https://radiorecord.hostingradio.ru/symph96.aacp"
+  },
+  {
+    "name": "Complextro",
+    "genre": "Electronic",
+    "url": "https://radiorecord.hostingradio.ru/complextro96.aacp"
+  },
+  {
+    "name": "Christmas Chill",
+    "genre": "Chill",
+    "url": "https://radiorecord.hostingradio.ru/christmaschill96.aacp"
+  },
+  {
+    "name": "Christmas",
+    "genre": "Holiday",
+    "url": "https://radiorecord.hostingradio.ru/christmas96.aacp"
+  },
+  {
+    "name": "Русская Зима",
+    "genre": "Русская музыка",
+    "url": "https://radiorecord.hostingradio.ru/ruszima96.aacp"
+  }
+]
