@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#111114">
+<title>Radio Record — Telegram Player</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{color-scheme:dark;--bg:#111114;--panel:#1b1b20;--muted:#9999a4;--red:#e32b3b;--line:#303038}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f5f7;font:15px system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:680px;margin:auto;padding:18px 15px 150px}
+header{display:flex;align-items:center;justify-content:space-between;margin:5px 0 18px}
+.brand{font-weight:900;letter-spacing:1.6px;font-size:23px}.sub{color:var(--muted);font-size:10px;letter-spacing:2px}
+.pill{font-size:10px;color:#ff8790;border:1px solid #6c2730;border-radius:20px;padding:6px 9px}
+.player{background:linear-gradient(135deg,#28232a,#19191f);border:1px solid #38323a;border-radius:18px;padding:17px;margin-bottom:18px}
+.kicker{font-size:10px;color:var(--muted);letter-spacing:1.4px}.now{font-size:23px;font-weight:800;margin:7px 0 2px}.genre{color:var(--muted);font-size:12px}
+.controls{display:flex;align-items:center;gap:12px;margin-top:16px}.play{border:0;border-radius:50%;width:48px;height:48px;background:var(--red);color:white;font-size:20px}
+.stop{border:1px solid #494952;border-radius:25px;padding:10px 15px;background:transparent;color:#eee}
+.status{font-size:11px;color:var(--muted);margin-left:auto}
+.search{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:white;font-size:14px;outline:none;margin:4px 0 12px}
+.filters{display:flex;gap:7px;overflow:auto;padding:0 0 12px;scrollbar-width:none}.chip{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:#ccc;border-radius:20px;padding:7px 11px;font-size:11px}.chip.active{background:#5b2028;border-color:#9c3440;color:white}
+.heading{display:flex;justify-content:space-between;align-items:center;margin:6px 0 8px}.heading strong{font-size:13px}.heading span{font-size:11px;color:var(--muted)}
+.station{display:flex;align-items:center;gap:11px;padding:12px 10px;border-bottom:1px solid #292930;cursor:pointer}.station:active{background:#222228}.station.current{background:#25191d}
+.station .ico{width:36px;height:36px;border-radius:10px;background:#292930;display:grid;place-items:center;color:#ff7c87;font-size:17px;flex-shrink:0}
+.info{min-width:0;flex:1}.name{font-weight:650;font-size:14px}.tag{color:var(--muted);font-size:11px;margin-top:2px}
+.actions{display:flex;align-items:center;gap:12px;color:#aaa}.fav{font-size:19px;border:0;background:none;color:#777;padding:4px}.fav.on{color:#ffcf61}.playmini{font-size:18px;color:#f17b84}
+.dock{position:fixed;bottom:0;left:0;right:0;background:rgba(20,20,24,.97);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));backdrop-filter:blur(15px)}
+.dockinner{max-width:680px;margin:auto;display:flex;align-items:center;gap:12px}.docktext{min-width:0;flex:1}.dockname{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dockgenre{font-size:11px;color:var(--muted)}
+.dock button{border:0;background:none;color:white;font-size:23px;padding:8px}.empty{color:var(--muted);text-align:center;padding:30px}
+audio{display:none}
+</style></head>
+<body><main>
+<header><div><div class="brand">RADIO RECORD</div><div class="sub">TELEGRAM RADIO PLAYER</div></div><div class="pill">LIVE RADIO</div></header>
+<section class="player">
+<div class="kicker">ТЕКУЩАЯ СТАНЦИЯ</div><div class="now" id="nowName">Выберите радиостанцию</div><div class="genre" id="nowGenre">Прямой эфир Radio Record</div>
+<div class="controls"><button class="play" id="mainPlay" aria-label="Воспроизвести">▶</button><button class="stop" id="stop">Остановить</button><span class="status" id="status">Ожидание</span></div>
+</section>
+<input class="search" id="search" placeholder="Поиск радиостанции..." autocomplete="off">
+<div class="filters" id="filters"></div>
+<div class="heading"><strong>Все радиостанции</strong><span id="count"></span></div>
+<div id="list"></div>
+</main>
+<div class="dock"><div class="dockinner"><div class="docktext"><div class="dockname" id="dockName">Radio Record</div><div class="dockgenre" id="dockGenre">Выберите станцию</div></div><button id="dockPlay" aria-label="Play">▶</button><button id="dockStop" aria-label="Stop">■</button></div></div>
+<audio id="audio" preload="none" playsinline></audio>
+<script>
+const tg=window.Telegram?.WebApp;if(tg){tg.ready();tg.expand();try{tg.setHeaderColor('#111114');tg.setBackgroundColor('#111114')}catch(e){}}
+const audio=document.getElementById('audio');
+let stations=[],current=null,activeGenre='Все',playing=false;
+const favKey='rr_favorites_v1';let favorites=new Set(JSON.parse(localStorage.getItem(favKey)||'[]'));
+const genres=['Все','Избранное',...new Set([])];
+fetch('./stations.json').then(r=>r.json()).then(data=>{stations=data;buildFilters();render()}).catch(()=>{document.getElementById('list').textContent='Не удалось загрузить список станций.'});
+function buildFilters(){const cats=['Все','Избранное',...new Set(stations.map(s=>s.genre))];const box=document.getElementById('filters');box.innerHTML='';cats.forEach(g=>{const b=document.createElement('button');b.className='chip'+(g===activeGenre?' active':'');b.textContent=g;b.onclick=()=>{activeGenre=g;buildFilters();render()};box.append(b)})}
+function render(){const q=document.getElementById('search').value.trim().toLowerCase();let rows=stations.filter(s=>(activeGenre==='Все'||(activeGenre==='Избранное'?favorites.has(s.name):s.genre===activeGenre))&&(!q||(s.name+' '+s.genre).toLowerCase().includes(q)));document.getElementById('count').textContent=rows.length+' станций';const list=document.getElementById('list');list.innerHTML='';if(!rows.length){list.innerHTML='<div class="empty">Ничего не найдено</div>';return}
+rows.forEach(s=>{const row=document.createElement('div');row.className='station'+(current?.name===s.name?' current':'');row.innerHTML='<div class="ico">♫</div><div class="info"><div class="name"></div><div class="tag"></div></div><div class="actions"><button class="fav" aria-label="Избранное">★</button><span class="playmini">▶</span></div>';row.querySelector('.name').textContent=s.name;row.querySelector('.tag').textContent=s.genre;const f=row.querySelector('.fav');f.textContent=favorites.has(s.name)?'★':'☆';f.classList.toggle('on',favorites.has(s.name));f.onclick=e=>{e.stopPropagation();favorites.has(s.name)?favorites.delete(s.name):favorites.add(s.name);localStorage.setItem(favKey,JSON.stringify([...favorites]));render()};row.onclick=()=>play(s);list.append(row)})}
+async function play(s){current=s;document.getElementById('nowName').textContent=s.name;document.getElementById('nowGenre').textContent='Radio Record · '+s.genre;document.getElementById('dockName').textContent=s.name;document.getElementById('dockGenre').textContent=s.genre;document.getElementById('status').textContent='Подключение…';audio.pause();audio.src=s.url;audio.load();try{await audio.play()}catch(e){document.getElementById('status').textContent='Не удалось запустить';}render()}
+function toggle(){if(!current){document.getElementById('status').textContent='Сначала выберите станцию';return}if(audio.paused)audio.play().catch(()=>document.getElementById('status').textContent='Нажмите ещё раз для запуска');else audio.pause()}
+function stop(){audio.pause();audio.removeAttribute('src');audio.load();document.getElementById('status').textContent='Остановлено';document.getElementById('mainPlay').textContent='▶';document.getElementById('dockPlay').textContent='▶'}
+audio.addEventListener('playing',()=>{document.getElementById('status').textContent='В эфире';document.getElementById('mainPlay').textContent='Ⅱ';document.getElementById('dockPlay').textContent='Ⅱ'});
+audio.addEventListener('pause',()=>{document.getElementById('mainPlay').textContent='▶';document.getElementById('dockPlay').textContent='▶';if(audio.src)document.getElementById('status').textContent='Пауза'});
+audio.addEventListener('error',()=>{document.getElementById('status').textContent='Поток недоступен или формат не поддержан'});
+document.getElementById('mainPlay').onclick=toggle;document.getElementById('dockPlay').onclick=toggle;document.getElementById('stop').onclick=stop;document.getElementById('dockStop').onclick=stop;document.getElementById('search').addEventListener('input',render);
+</script></body></html>
